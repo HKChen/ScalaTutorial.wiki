@@ -1,2 +1,2 @@
-* [extends "Application" is abandoned on scala 2.9 version and deleted on 2.11 version](https://issues.scala-lang.org/browse/SI-1910) (book page 115)
+* [extends "Application" is abandoned on scala 2.9 version and removed on 2.11 version](https://issues.scala-lang.org/browse/SI-1910) (book page 115)
 * [Octal can't use after scala 2.10 version](https://issues.scala-lang.org/browse/SI-7618) (book page 119)
